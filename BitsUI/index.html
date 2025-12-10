@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Bits Brewer – Suppliers</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <!-- Fake browser bar just to match sketch vibe -->
+        <header class="top-bar">
+            <div class="top-bar-left">
+                <span class="nav-arrow">&lt;</span>
+                <span class="nav-arrow">&gt;</span>
+                <span class="nav-refresh">&#x21bb;</span>
+                <span class="top-url">https://bitsbrewery.example/suppliers</span>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-avatar">CR</span>
+            </div>
+        </header>
+
+        <div class="app-body">
+            <!-- LEFT SIDEBAR NAV -->
+            <nav class="sidebar">
+                <div class="sidebar-section">
+                    <h2 class="sidebar-title">Home</h2>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2 class="sidebar-title">Pub</h2>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2 class="sidebar-title">Sales</h2>
+                    <ul>
+                        <li>&#x25BC; Brew</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2 class="sidebar-title">Ingredients</h2>
+                    <ul>
+                        <li>&#x25BC; Recipe</li>
+                        <li>&#x25BC; Brew Products</li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2 class="sidebar-title">Admin</h2>
+                    <ul>
+                        <li>Manage employees</li>
+                        <li>Manage data</li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- MAIN CONTENT -->
+            <main class="main-content">
+                <div class="main-header">
+                    <h1>Suppliers</h1>
+                    <button class="btn-primary">Add Supplier</button>
+                </div>
+
+                <section class="table-card">
+                    <table class="suppliers-table">
+                        <thead>
+                            <tr>
+                                <th>Id</th>
+                                <th>Name</th>
+                                <th>Contact</th>
+                                <th>Phone</th>
+                                <th>Ingredients</th>
+                                <th class="actions-col">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>324</td>
+                                <td>Carl Smith Co.</td>
+                                <td>Carl Smith</td>
+                                <td>541-555-0101</td>
+                                <td>Hops</td>
+                                <td class="actions-col">
+                                    <button class="btn-small">Edit</button>
+                                    <button class="btn-small btn-danger">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>876</td>
+                                <td>Lucky Star Farms</td>
+                                <td>Sue Lucky</td>
+                                <td>541-555-0102</td>
+                                <td>Yeast</td>
+                                <td class="actions-col">
+                                    <button class="btn-small">Edit</button>
+                                    <button class="btn-small btn-danger">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>125</td>
+                                <td>Bob’s Spice Co.</td>
+                                <td>Bob Dee</td>
+                                <td>541-555-0103</td>
+                                <td>Spices</td>
+                                <td class="actions-col">
+                                    <button class="btn-small">Edit</button>
+                                    <button class="btn-small btn-danger">Delete</button>
+                                </td>
+                            </tr>
+                            <!-- extra empty rows to look like your sketch -->
+                            <tr class="empty-row"><td colspan="6">&nbsp;</td></tr>
+                            <tr class="empty-row"><td colspan="6">&nbsp;</td></tr>
+                            <tr class="empty-row"><td colspan="6">&nbsp;</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="note-card">
+                    <h2>Note</h2>
+                    <p>
+                        All changes to suppliers will go through an admin review 
+                        step before they are saved to the database.
+                    </p>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
