@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BitsAPI/BitsAPI.csproj" Id="5cbb3786-0957-4c24-92ee-2d52d637fd48" />
+  <Project Path="BitsEFClasses/BitsEFClasses.csproj" />
+  <Project Path="BitsTests/BitsTests.csproj" />
+</Solution>
